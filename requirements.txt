@@ -1,0 +1,10 @@
+tensorflow>=2.10.0
+opencv-python>=4.7.0
+mediapipe>=0.10.0
+scikit-learn>=1.2.0
+matplotlib>=3.6.0
+numpy>=1.23.0
+pyttsx3>=2.90
+visualkeras>=0.0.2
+scipy>=1.10.0
+jupyter>=1.0.0
